@@ -1,0 +1,143 @@
+:root {
+    --bg:#ffffff;
+    --text:#1a1a1a;
+    --primary:#4e3535;/*Modern Indigo*/
+    --secondary:#f3f4f6;
+    --card-shadow:0 10px 4px 6px rgba(0,0,0,0.1);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Inter',-apple-system,sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem 10%;
+    align-items: center;
+    background-color: rgb(152, 40, 40);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo{
+    font-size: 1.2rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap:2rem;
+}
+
+nav a{
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 600;
+}
+
+.hero{
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 10%;
+    background-color: #7f7f85;
+    color: white;
+}
+
+.hightlight{
+    color: var(--primary);
+}
+
+.btn{
+    margin-top: 1.5rem;
+    padding: 0.8rem 2rem;
+    background: var(--primary);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0,3s;
+}
+
+section-title{
+    text-align: center;
+    padding:4rem 10% 0;
+    font-size:2rem;
+}
+
+.project-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2.5rem;
+    padding: 2rem 10% 4rem;
+}
+
+.card{
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow:var(--card-shadow);
+    transition:transform 0.3s ease;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+card-img{
+    height: 180px;
+    width: 100%;
+    object-fit: fill;
+    background: #ddd;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+.card-content{
+    padding: 1.5rem;
+}
+
+.card-content h3{
+    margin-bottom: 0.5rem;
+    font-size: 1.25rem;
+}
+
+.card-content p{
+    color: #555;
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+}
+
+.card-link{
+    text-decoration: none;
+    color: #444;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+footer{
+    text-align: center;
+    padding: 3rem 10%;
+    background-color: #f9fafb;
+    color: #555;
+    font-size: 0.9rem;
+}
+
+H3{
+    align-self: center;
+}
